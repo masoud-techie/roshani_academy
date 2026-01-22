@@ -1,0 +1,15 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  name: MyString
+  duration: 1
+  start_date: 2026-01-21
+  end_date: 2026-01-21
+  program: one
+
+two:
+  name: MyString
+  duration: 1
+  start_date: 2026-01-21
+  end_date: 2026-01-21
+  program: two

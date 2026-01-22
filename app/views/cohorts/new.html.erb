@@ -1,0 +1,11 @@
+<% content_for :title, "New cohort" %>
+
+<h1>New cohort</h1>
+
+<%= render "form", cohort: @cohort %>
+
+<br>
+
+<div>
+  <%= link_to "Back to cohorts", cohorts_path %>
+</div>
