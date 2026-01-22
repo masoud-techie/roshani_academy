@@ -1,30 +1,20 @@
-<p style="color: green"><%= notice %></p>
+<div>
+  <p style="color: green"><%= notice %></p>
 
-<h1><%= @program.name %></h1>
+  <h1><%= @program.name %></h1>
 
-<p>
-  <strong>Description:</strong>
-  <%= @program.description %>
-</p>
+  <p>
+    <strong>Description:</strong>
+    <%= @program.description %>
+  </p>
+  <%= link_to "Edit program", edit_program_path(@program) %> | 
+  <%= link_to "Back to programs", programs_path %>
+  <hr>
 
-<hr>
+  <h2>Cohorts</h2>
 
-<h2>Cohorts</h2>
+  <%= render "cohorts/cohorts", program: @program%>
 
-<% if @program.cohorts.any? %>
-  <ul>
-    <% @program.cohorts.each do |cohort| %>
-      <li>
-        <strong><%= cohort.name %></strong><br>
-        Start: <%= cohort.start_date %><br>
-        End: <%= cohort.end_date %><br>
-        Duration: <%= cohort.duration %> days
-      </li>
-    <% end %>
-  </ul>
-<% else %>
-  <p>No cohorts yet for this program.</p>
-<% end %>
+</div>
 
-<%= link_to "Edit program", edit_program_path(@program) %> |
-<%= link_to "Back to programs", programs_path %>
+

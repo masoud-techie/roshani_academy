@@ -4,6 +4,10 @@ body {
   font-family: Arial, sans-serif;
 }
 
+body a {
+    text-decoration: none;
+}
+
 .container {
   max-width: 800px;
   margin: 0 auto;
@@ -56,4 +60,71 @@ body {
 .program-name a{
     text-decoration: none;
     color: #0270a3;
+}
+
+
+/* Cohorts table*/
+.cohort-list {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.cohort-list table {
+  width: 100%;
+  border-collapse: collapse;   /* removes double borders */
+  table-layout: fixed;         /* evenly distributes columns */
+  font-family: system-ui, sans-serif;
+}
+
+.cohort-list th,
+.cohort-list td {
+  border: 1px solid #d1d5db;    /* light gray */
+  padding: 10px 12px;
+  text-align: left;
+}
+
+.cohort-list th {
+  background-color: #f3f4f6;   /* light header background */
+  font-weight: 600;
+}
+
+.cohort-list tr:nth-child(even) td {
+  background-color: #fafafa;   /* subtle zebra striping */
+}
+
+.cohort-list tr:hover td {
+  background-color: #f0f9ff;   /* hover effect */
+}
+
+/* Button */
+
+.btn a{
+  display: inline-block;
+  padding: 5px 8px;
+  background-color: #383838;  
+  color: #dbdbdb;
+  text-decoration: none;
+  border-radius: 3px;
+  font-weight: 500;
+  border: 1px solid transparent;
+  transition: background-color 0.15s ease, transform 0.05s ease, box-shadow 0.15s ease;
+}
+
+.btn a:hover {
+  background-color: #525252;
+}
+
+.btn a:active {
+  transform: translateY(1px);
+}
+
+.btn a:focus {
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(238, 238, 238, 0.4);
+}
+
+
+.flex {
+  display: flex;
+  gap: 10px;
 }

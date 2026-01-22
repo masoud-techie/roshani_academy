@@ -1,0 +1,17 @@
+<div class="cohort-list" id="cohort">
+    <% if program.cohorts.any? %>
+        <table>
+            <tr>
+            <th>Name</th>
+            <th>Duration (weeks)</th>
+            <th>Start Date</th>
+            <th>End Date</th>
+            </tr>
+            <% program.cohorts.each do |cohort| %>
+                <%= render "cohorts/cohort", cohort: cohort %>
+            <% end %>
+        </table>  
+    <% else %>
+        <p>No cohorts yet for this program.</p>
+    <% end %>
+</div>

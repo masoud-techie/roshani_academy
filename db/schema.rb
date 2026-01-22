@@ -10,7 +10,17 @@
 #
 # It's strongly recommended that you check this file into your version control system.
 
-ActiveRecord::Schema[8.1].define(version: 2026_01_22_002839) do
+ActiveRecord::Schema[8.1].define(version: 2026_01_22_211659) do
+  create_table "coaches", force: :cascade do |t|
+    t.integer "cohort_id", null: false
+    t.datetime "created_at", null: false
+    t.string "first_name"
+    t.string "last_name"
+    t.string "login_id"
+    t.datetime "updated_at", null: false
+    t.index ["cohort_id"], name: "index_coaches_on_cohort_id"
+  end
+
   create_table "cohorts", force: :cascade do |t|
     t.datetime "created_at", null: false
     t.integer "duration"
@@ -29,5 +39,17 @@ ActiveRecord::Schema[8.1].define(version: 2026_01_22_002839) do
     t.datetime "updated_at", null: false
   end
 
+  create_table "students", force: :cascade do |t|
+    t.integer "cohort_id", null: false
+    t.datetime "created_at", null: false
+    t.string "first_name"
+    t.string "last_name"
+    t.string "login_id"
+    t.datetime "updated_at", null: false
+    t.index ["cohort_id"], name: "index_students_on_cohort_id"
+  end
+
+  add_foreign_key "coaches", "cohorts"
   add_foreign_key "cohorts", "programs"
+  add_foreign_key "students", "cohorts"
 end
