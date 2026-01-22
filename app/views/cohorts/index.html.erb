@@ -4,19 +4,8 @@
 
 <h1>All Cohorts</h1>
 
-<div class="cohort-list" id="cohort">
-  <table>
-    <tr>
-      <th>Name</th>
-      <th>Duration (weeks)</th>
-      <th>Start Date</th>
-      <th>End Date</th>
-    </tr>
-    <% @cohorts.each do |cohort| %>
-        <%= render cohort %>
-    <% end %>
-  </table>  
-</div>
+<%= render "cohorts/cohorts", cohorts: @cohorts%>
+
 <div class="btn">
 <%= link_to "New cohort", new_cohort_path %>
 </div>

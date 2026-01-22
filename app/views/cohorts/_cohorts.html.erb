@@ -1,5 +1,5 @@
 <div class="cohort-list" id="cohort">
-    <% if program.cohorts.any? %>
+    <% if cohorts.any? %>
         <table>
             <tr>
             <th>Name</th>
@@ -7,7 +7,7 @@
             <th>Start Date</th>
             <th>End Date</th>
             </tr>
-            <% program.cohorts.each do |cohort| %>
+            <% cohorts.each do |cohort| %>
                 <%= render "cohorts/cohort", cohort: cohort %>
             <% end %>
         </table>  
